@@ -6,9 +6,11 @@ DataPublic is raw data archives for important social issues and major public org
 
 ## Features and Roadmap
 
+### Roadmap
 * SysOp can add editors.
 * Editors can post data title, description and source with link.
 * Editors can co-edit other editor's post.
 * Anybody can attach related news.
 * Anybody can post comments about that data.
 * Anybody can post opinions about DataPublic.
+* if API of each data is available, API is also provided.
